@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+runs/
+final/
+final_experiments/
+*.pth
+*.pt
+.env
+.venv/
+venv/
